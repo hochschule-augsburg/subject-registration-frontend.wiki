@@ -8,7 +8,7 @@ See this [page](https://github.com/hsa-projects/subject-registration-frontend/wi
 
 This section contains some useful links during development.
 
-### Links to the different components (frontend, backend, etc.)
+### Links to the different components (e.g. frontend)
 
 * Frontend: http://localhost:3000/
 * Keycloak console: http://localhost:8080/auth (login with username `admin` and password `kcwpf`)
