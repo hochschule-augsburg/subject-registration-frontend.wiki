@@ -4,6 +4,10 @@ This page explains how to configure and start the frontend step by step.
 
 **Note:** Make sure that you're connected to the HSA VPN!
 
+### 0. Install dependencies
+
+At first, the dependencies of this project need to be installed. Run `npm install` inside the project root folder in order to do this.
+
 ### 1. Keycloak server
 
 Init the keycloak server with `sudo docker-compose up` (at path `subject-registration/docker`, backend repo)
