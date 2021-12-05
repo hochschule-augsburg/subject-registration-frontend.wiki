@@ -1,8 +1,10 @@
-## Start
+## Overview
 
 Welcome to the wiki of the frontend repository of the HSA subject registration project!
 
-See this [page](https://github.com/hsa-projects/subject-registration-frontend/wiki/Getting-started) to get started with the project. (configuration and installation of the frontend)
+* **Getting started:** See this [page](https://github.com/hsa-projects/subject-registration-frontend/wiki/Getting-started) if you want to know how to setup the frontend in detail.
+* **Keycloak server configuration:** See this [page](https://github.com/hsa-projects/subject-registration-frontend/wiki/Keycloak-server-configuration) if you need information on how to configure the keycloak server.
+* **Troubleshooting:** Go [here](https://github.com/hsa-projects/subject-registration-frontend/wiki/Troubleshooting) if you need help resolving some issues.
 
 ## Links
 
