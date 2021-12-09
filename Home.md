@@ -6,6 +6,8 @@ Welcome to the wiki of the frontend repository of the HSA subject registration p
 * **Keycloak server configuration:** See this [page](https://github.com/hsa-projects/subject-registration-frontend/wiki/Keycloak-server-configuration) if you need information on how to configure the keycloak server.
 * **Troubleshooting:** Go [here](https://github.com/hsa-projects/subject-registration-frontend/wiki/Troubleshooting) if you need help resolving some issues.
 
+Working backend commit: `feat/authconverter` hash 2bb0287b84cb424579fb93b2265623c509d479c1
+
 ## Links
 
 This section contains some useful links during development.
