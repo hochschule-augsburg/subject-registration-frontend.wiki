@@ -8,7 +8,7 @@ This page explains how to configure and start the frontend step by step.
 
 ### 0. Install dependencies
 
-At first, the dependencies of this project need to be installed. Run `npm install` inside the project root folder in order to do this.
+At first, the dependencies of this project need to be installed. Run `npm install` or `yarn` inside the project root folder in order to do this.
 
 ### 1. Keycloak server
 
