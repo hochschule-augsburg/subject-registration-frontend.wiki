@@ -13,3 +13,23 @@ Usually, the synchronization is done automatically. In order to do this manually
 To access all APIs, you need to join the `wpf-admin` group (else you get error code 403). See screenshot below to find out how to do this:
 
 ![image](https://user-images.githubusercontent.com/83591066/144626529-4eac0a42-1f2e-4630-b034-3cfe9973ddb4.png)
+
+## Access keycloak files inside docker container
+
+### Preconditions
+
+Once the container is running, run `sudo docker ps` in a terminal and copy the ID of the container.
+
+### Copy files from/to the container/host
+
+From host to the container:
+
+`sudo docker cp /path/to/host/files <container-ID>:/path/inside/container/`
+
+From container to the host:
+
+`sudo docker cp <container-ID>:/path/inside/container/ /path/to/host/files`
+
+### Open bash shell inside container
+
+`sudo docker exec -it <container-ID> bin/bash`
