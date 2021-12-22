@@ -11,6 +11,13 @@ Welcome to the wiki of the frontend repository of the HSA subject registration p
 * Working backend commit: `feat/authconverter` hash 2bb0287b84cb424579fb93b2265623c509d479c1
 * dev dependency `customize-cra` not needed anymore?
 
+## Project structure
+
+* `./github/workflows`: files relevant for the github pipeline
+* `docker`: contains the Dockerfile which is used to deploy the project to the github pipline
+* `keycloak/hsa-theme/login`: contains a custom keycloak login theme that can be used to deploy it to the keycloak server
+* `public`: contains the `keycloak.json` file for the keycloak server configuration
+* `src`: contains the actual source code of this project
 
 ## Links
 
