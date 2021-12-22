@@ -23,4 +23,5 @@ This section contains some useful links during development.
 * Backend SwaggerUI: http://localhost:9090/swagger-ui.html
 
 ### General links
+* Confluence page: https://confluence.informatik.hs-augsburg.de/pages/viewpage.action?pageId=48103874
 * keycloak js docs: https://github.com/keycloak/keycloak-documentation/blob/master/securing_apps/topics/oidc/javascript-adapter.adoc
