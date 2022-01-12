@@ -33,3 +33,13 @@ From container to the host:
 ### Open bash shell inside container
 
 `sudo docker exec -it <container-ID> bin/bash`
+
+## Insert themes manually into keycloak server
+
+In order to insert custom themes manually into the keycloak server, you can edit under `keycloak > volumes` in the `docker-compse.yml` file (path `subject-registration/docker`):
+
+`- "/path/to/subject-registration-frontend/keycloak/hsa-theme/:/opt/jboss/keycloak/themes/hsa-theme"`
+
+### Edit restart docker container option
+
+This is especially useful when you start the keycloak and backend server at the same time. It might happen that the initialization of the backend server is faster than the keycloak server. This causes the backend initialization to fail. To address this issue, add `restart: always` at the backend docker container in the `docker-compse.yml` file under `subject-registration/docker`.
