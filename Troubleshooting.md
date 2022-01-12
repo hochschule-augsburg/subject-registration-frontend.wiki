@@ -48,3 +48,7 @@ To enable CORS in backend, you need to edit a specific file from the backend sou
 * Go to `src/main/java/de/hochschule/augsburg/security/SecurityConfig.java`
 * Remove `http.csrf().disable();`
 * Add `http.cors();`
+
+### Error "Timeout when waiting for 3rd party check iframe message"
+
+This could happen if you change the authentication link to something other than `http://localhost:8080/auth` in `public/keycloak.json`. The server might not be responsive that time. Try to change it to localhost to see if it works there.
